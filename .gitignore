@@ -1,0 +1,14 @@
+# Eclipse 設定・ビルド成果物
+bin/
+.tmp/
+*.class
+
+# Eclipse メタデータ
+.metadata/
+.settings/
+.classpath
+.project
+
+# OS 固有の自動生成ファイル
+.DS_Store
+Thumbs.db
